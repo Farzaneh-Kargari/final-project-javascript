@@ -1,0 +1,1799 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "موبایل",
+      "icon": "#Mobile",
+      "image": "./src/images/موبایل.webp",
+      "link": "/Mobile",
+      "allProducts": {
+        "title": "همه محصولات موبایل <",
+        "link": "https://www.digikala.com/search/category-mobile-phone/"
+      },
+
+      "columns": [
+        {
+          "sections": [
+            {
+              "title": "برند های مختلف گوشی موبایل >",
+              "link": "https://www.digikala.com/landing/mobile_brands/",
+              "items": [
+                {
+                  "title": "گوشی سامسونگ",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/samsung/"
+                },
+                {
+                  "title": "گوشی شیائومی",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/xiaomi/"
+                },
+                {
+                  "title": "گوشی نوکیا",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/nokia/?sort=7"
+                },
+                {
+                  "title": "گوشی ریلمی",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/realme/"
+                },
+                {
+                  "title": "گوشی سایفر",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/cypher/"
+                },
+                {
+                  "title": "گوشی آنر",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/honor/"
+                },
+                {
+                  "title": "گوشی هوآوی",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/huawei/"
+                },
+                {
+                  "title": "گوشی داریا",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/daria/"
+                },
+                {
+                  "title": "گوشی موتورولا",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/motorola/"
+                },
+                {
+                  "title": "گوشی آلکاتل",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/alcatel/"
+                },
+                {
+                  "title": "گوشی ردتون",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/redtone/"
+                },
+                {
+                  "title": "گوشی تی سی ال",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/TCL/"
+                },
+                {
+                  "title": "گوشی تی سی اچ",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/tch/"
+                },
+                {
+                  "title": "گوشی وکال",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/vocal/"
+                },
+                {
+                  "title": "گوشی وان پلاس",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/oneplus/"
+                },
+                {
+                  "title": "گوشی پوکو",
+                  "link": "https://www.digikala.com/tags/poco/"
+                },
+                {
+                  "title": "گوشی دوجی",
+                  "link": "https://www.digikala.com/search/category-mobile-phone/doogee/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "گوشی براساس قیمت >",
+              "link": "https://www.digikala.com/search/category-mobile-phone/",
+
+              "items": [
+                {
+                  "title": "گوشی ارزان",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/division-economic/"
+                },
+                {
+                  "title": "گوشی موبایل قسطی",
+                  "link": "https://www.mydigipay.com/credit/mobile/"
+                },
+                {
+                  "title": "گوشی تا  2میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/up-to-29000000/"
+                },
+                {
+                  "title": "گوشی تا 5 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-35000000-up-to-59000000/"
+                },
+                {
+                  "title": "گوشی تا 7 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-55000000-up-to-79000000/"
+                },
+                {
+                  "title": "گوشی تا 10 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-85000000-up-to-109000000/"
+                },
+                {
+                  "title": "گوشی تا 12 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-105000000-up-to-129000000/"
+                },
+                {
+                  "title": "گوشی تا 15 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-135000000-up-to-159000000/"
+                },
+                {
+                  "title": "گوشی تا 20 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-155000000-up-to-209000000/"
+                },
+
+                {
+                  "title": "گوشی تا 25 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-205000000-up-to-259000000/"
+                },
+                {
+                  "title": "گوشی تا 30 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-255000000-up-to-309000000/"
+                },
+                {
+                  "title": "گوشی تا 50 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-400000000-up-to-509000000/"
+                },
+
+                {
+                  "title": "گوشی تا 70 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-mobile-phone/from-500000000-up-to-709000000/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "لوازم جانبی موبایل >",
+              "link": "https://www.digikala.com/search/category-mobile-accessories/",
+              "items": [
+                {
+                  "title": "شارژر گوشی",
+                  "link": "https://www.digikala.com/search/category-car-charger/"
+                },
+                {
+                  "title": "شارژر وایرلس",
+                  "link": "https://www.digikala.com/search/facet/category-car-charger/communication-ports-wireless/"
+                },
+                {
+                  "title": "کابل شارژ تایپ سی",
+                  "link": "https://www.digikala.com/search/facet/category-car-charger/communication-ports-usb-type-c/"
+                },
+                {
+                  "title": "قاب گوشی",
+                  "link": "https://www.digikala.com/search/category-cell-phone-pouch-cover/"
+                },
+                {
+                  "title": "گلس گوشی",
+                  "link": "https://www.digikala.com/search/category-cell-phone-screen-guard/"
+                },
+                {
+                  "title": "شارژر فندکی",
+                  "link": "https://www.digikala.com/search/facet/category-car-charger/car-charger/"
+                },
+                {
+                  "title": "هولدر گوشی موبایل",
+                  "link": "https://www.digikala.com/search/category-cell-phone-holder/"
+                },
+                {
+                  "title": "کابل شارژ و مبدل",
+                  "link": "https://www.digikala.com/search/category-cell-phone-data-cable/"
+                },
+                {
+                  "title": "پاوربانک (شارژر همراه)",
+                  "link": "https://www.digikala.com/search/category-power-bank/"
+                },
+                {
+                  "title": "پاوراستیشن",
+                  "link": "https://www.digikala.com/tags/power-station/"
+                },
+                {
+                  "title": "مونوپاد",
+                  "link": "https://www.digikala.com/tags/monopod/"
+                },
+                {
+                  "title": "کاور ایرپاد",
+                  "link": "https://www.digikala.com/search/facet/category-cell-phone-pouch-cover/compatible-with-mobile-phones-apple-airpod/"
+                },
+                {
+                  "title": "هولدر گردنی",
+                  "link": "https://www.digikala.com/tags/neck-phone-holder/"
+                },
+                {
+                  "title": "فن خنک کننده گوشی",
+                  "link": "https://www.digikala.com/tags/phone-cooler/"
+                },
+                {
+                  "title": "دسته بازی موبایل",
+                  "link": "https://www.digikala.com/tags/mobile-joystick/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "داغ ترین ها >",
+              "link": "https://www.digikala.com/search/category-mobile-phone/product-list/?sort=7",
+              "items": [
+                {
+                  "title": "گوشی s26",
+                  "link": "https://www.digikala.com/tags/samsung-s26/"
+                },
+                {
+                  "title": "آیفون17",
+                  "link": "https://www.digikala.com/tags/iphone-17/"
+                },
+                {
+                  "title": "گوشی s25 سامسونگ",
+                  "link": "https://www.digikala.com/tags/samsung-s25/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "لپ تاپ",
+      "icon": "#Laptop",
+      "image": "./src/images/لپ تاپ.webp",
+      "link": "/laptop",
+      "allProducts": {
+        "title": "همه محصولات لپ تاپ",
+        "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/"
+      },
+      "columns": [
+        {
+          "sections": [
+            {
+              "title": "لپ تاپ ایسوس >",
+              "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/asus/",
+              "items": [
+                {
+                  "title": "لپ تاپ vivobook",
+                  "link": "https://www.digikala.com/tags/asus-vivobook/"
+                },
+                {
+                  "title": "لپ تاپ zenbook",
+                  "link": "https://www.digikala.com/tags/asus-zenbook/"
+                },
+                {
+                  "title": "لپ تاپ ROG",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                }
+              ]
+            },
+            {
+              "title": "لپ تاپ لنوو >",
+              "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/lenovo/",
+              "items": [
+                {
+                  "title": "لپ تاپ v15",
+                  "link": "https://www.digikala.com/tags/lenovo-v15/"
+                },
+                {
+                  "title": "لپ تاپ ideapad 1",
+                  "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+                },
+                {
+                  "title": "لپ تاپ thinkpad",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "لپ تاپ گیمینگ >",
+              "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game/",
+              "items": [
+                {
+                  "title": "لپ تاپ گیمینگ ایسوس",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-asus/"
+                },
+                {
+                  "title": "لپ تاپ گیمینگ لنوو",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-lenovo/"
+                },
+                {
+                  "title": "لپ تاپ گیمینگ acer",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-acer/"
+                },
+                {
+                  "title": "لپ تاپ گیمینگ hp",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/classification-for-game-hp/"
+                }
+              ]
+            },
+            {
+              "title": "براساس مدل کارت گرافیک",
+              "link": "https://www.digikala.com/landing/laptop-by-gpu/",
+              "items": [
+                {
+                  "title": "لپ تاپ rtx 2050",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-2050/"
+                },
+                {
+                  "title": "لپ تاپ rtx 3050",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-3050/"
+                },
+                {
+                  "title": "لپ تاپ rtx 4050",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/graphic-processor-model-geforce-rtx-4050/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "قیمت لپ تاپ >",
+              "link": "https://www.digikala.com/search/category-notebook-netbook-ultrabook/",
+              "items": [
+                {
+                  "title": "لپ تاپ تا 50 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-455000000-up-to-509000000/"
+                },
+                {
+                  "title": "لپ تاپ تا 60 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-555000000-up-to-609000000/"
+                },
+                {
+                  "title": "لپ تاپ تا 70 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-655000000-up-to-709000000/"
+                },
+                {
+                  "title": "لپ تاپ تا 80 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-755000000-up-to-809000000/"
+                },
+                {
+                  "title": "لپ تاپ تا 90 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-855000000-up-to-909000000/"
+                },
+                {
+                  "title": "لپ تاپ تا 100 میلیون",
+                  "link": "https://www.digikala.com/search/facet/category-notebook-netbook-ultrabook/from-955000000-up-to-1009000000/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "کالای دیجیتال",
+      "icon": "#DigitalTools",
+      "image": "./src/images/کالای دیجیتال.webp",
+      "link": "/DigitalTools",
+      "allProducts": {
+        "title": "همه محصولات کالای دیجیتال",
+        "link": "https://www.digikala.com/main/electronic-devices/"
+      },
+      "columns": [
+        {
+          "sections": [
+            {
+              "title": "کنسول بازی >",
+              "link": "https://www.digikala.com/search/category-game-console/",
+              "items": [
+                {
+                  "title": "PS5",
+                  "link": "https://www.digikala.com/tags/asus-vivobook/"
+                },
+                {
+                  "title": "PS5 slim",
+                  "link": "https://www.digikala.com/tags/asus-zenbook/"
+                },
+                {
+                  "title": "ps5 pro",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "XBOX",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "Gamestick",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                }
+              ]
+            },
+            {
+              "title": "گیمینگ >",
+              "link": "https://www.digikala.com/landing/gaming/",
+              "items": [
+                {
+                  "title": "ست گیمینگ",
+                  "link": "https://www.digikala.com/tags/lenovo-v15/"
+                },
+                {
+                  "title": "دسته بازی",
+                  "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+                },
+                {
+                  "title": "بازی PS4",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                },
+                {
+                  "title": "بازی PS5",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "هدفون >",
+              "link": "https://www.digikala.com/search/category-headphone/",
+              "items": [
+                {
+                  "title": "هدفون بی سیم",
+                  "link": "https://www.digikala.com/tags/asus-vivobook/"
+                },
+                {
+                  "title": "هدفون گیمینگ",
+                  "link": "https://www.digikala.com/tags/asus-zenbook/"
+                },
+                {
+                  "title": "هدفون انکر",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سونی",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سیائومی",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سامسونگ",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                }
+              ]
+            },
+            {
+              "title": "پرینتر >",
+              "link": "https://www.digikala.com/search/category-printer/",
+              "items": [
+                {
+                  "title": "پرینتر رنگی",
+                  "link": "https://www.digikala.com/tags/lenovo-v15/"
+                },
+                {
+                  "title": "پرینتر لیبل زن",
+                  "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+                },
+                {
+                  "title": "پرینتر حرارتی",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                },
+                {
+                  "title": "پرینتر سه بعدی",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "هدفون >",
+              "link": "https://www.digikala.com/search/category-headphone/",
+              "items": [
+                {
+                  "title": "هدفون بی سیم",
+                  "link": "https://www.digikala.com/tags/asus-vivobook/"
+                },
+                {
+                  "title": "هدفون گیمینگ",
+                  "link": "https://www.digikala.com/tags/asus-zenbook/"
+                },
+                {
+                  "title": "هدفون انکر",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سونی",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سیائومی",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                },
+                {
+                  "title": "هدفون سامسونگ",
+                  "link": "https://www.digikala.com/tags/rog-laptops/"
+                }
+              ]
+            },
+            {
+              "title": "پرینتر >",
+              "link": "https://www.digikala.com/search/category-printer/",
+              "items": [
+                {
+                  "title": "پرینتر رنگی",
+                  "link": "https://www.digikala.com/tags/lenovo-v15/"
+                },
+                {
+                  "title": "پرینتر لیبل زن",
+                  "link": "https://www.digikala.com/tags/lenovo-ideapad-1/"
+                },
+                {
+                  "title": "پرینتر حرارتی",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                },
+                {
+                  "title": "پرینتر سه بعدی",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "خانه و آشپزخانه",
+      "icon": "#HomeAndKitchen",
+      "image": "./src/images/خانه و اشپزخانه.webp",
+      "link": "/homeandkitchen",
+      "allProducts": {
+        "title": "همه محصولات خانه و آشپزخانه",
+        "link": "https://www.digikala.com/main/home-and-kitchen/"
+      },
+      "columns": [
+        {
+          "sections": [
+            {
+              "title": "ظروف پخت و پز >",
+              "link": "https://www.digikala.com/search/category-cooking-dishes/",
+              "items": [
+                {
+                  "title": "قابلمه و تابه",
+                  "link": "https://www.digikala.com/search/category-pots-pans/"
+                },
+                {
+                  "title": "زودپز",
+                  "link": "https://www.digikala.com/search/category-pressurecooker/"
+                },
+                {
+                  "title": "سرویس پخت و پز",
+                  "link": "https://www.digikala.com/search/category-pots-pans/"
+                }
+              ]
+            },
+            {
+              "title": "ابزار آشپزی >",
+              "link": "https://www.digikala.com/search/category-cooking-tools/",
+              "items": [
+                {
+                  "title": "قیف",
+                  "link": "https://www.digikala.com/search/category-funnel/"
+                },
+                {
+                  "title": "چاقو",
+                  "link": "https://www.digikala.com/search/category-Cooking-knife/"
+                },
+                {
+                  "title": "گردوشکن",
+                  "link": "https://www.digikala.com/tags/thinkpad-laptop/"
+                },
+                {
+                  "title": "صافی",
+                  "link": "https://www.digikala.com/search/category-virgo-1/"
+                },
+                {
+                  "title": "فندک آشپزخانه",
+                  "link": "https://www.digikala.com/search/category-kitchenlighter/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "مبل >",
+              "link": "https://www.digikala.com/search/category-sofa/",
+              "items": [
+                {
+                  "title": "مبل راحتی",
+                  "link": "https://www.digikala.com/tags/sofa/"
+                },
+                {
+                  "title": "بادی",
+                  "link": "https://www.digikala.com/tags/sofa/"
+                },
+                {
+                  "title": "تختخواب شو",
+                  "link": "https://www.digikala.com/tags/Sofa-bed/"
+                },
+                {
+                  "title": "مبل اداری",
+                  "link": "https://www.digikala.com/search/category-waiting-chair/"
+                },
+                {
+                  "title": "صندلی کودک",
+                  "link": "https://www.digikala.com/search/category-childrens-bedroom-furniture/"
+                },
+                {
+                  "title": "مبل مینیمال",
+                  "link": "https://www.digikala.com/tags/Minimal-sofa/"
+                }
+              ]
+            },
+            {
+              "title": "دکوراسیون خانگی >",
+              "link": "https://www.digikala.com/search/category-household-furniture/",
+              "items": [
+                {
+                  "title": "کتابخانه",
+                  "link": "https://www.digikala.com/search/category-home-library/"
+                },
+                {
+                  "title": "کنسول",
+                  "link": "https://www.digikala.com/search/category-console/"
+                },
+                {
+                  "title": "صندلی",
+                  "link": "https://www.digikala.com/search/category-counter-chair/"
+                },
+                {
+                  "title": "میز تلویزیون",
+                  "link": "https://www.digikala.com/search/category-tv-tables/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "sections": [
+            {
+              "title": "حمام >",
+              "link": "https://www.digikala.com/search/category-bathroom/",
+              "items": [
+                {
+                  "title": "حوله",
+                  "link": "https://www.digikala.com/search/category-towel/"
+                },
+                {
+                  "title": "دمپایی",
+                  "link": "https://www.digikala.com/search/category-slippers/"
+                },
+                {
+                  "title": "پرده حمام",
+                  "link": "https://www.digikala.com/search/category-showercurtains/"
+                },
+                {
+                  "title": "ابزار حمام",
+                  "link": "https://www.digikala.com/search/category-bathtools/"
+                },
+                {
+                  "title": "لیف",
+                  "link": "https://www.digikala.com/search/category-washingmitt/"
+                }
+              ]
+            },
+            {
+              "title": "تهیه و سرو چای و قهوه >",
+              "link": "https://www.digikala.com/search/category-kettleandteapot/",
+              "items": [
+                {
+                  "title": "قهوه ساز و دمنوش ساز",
+                  "link": "https://www.digikala.com/search/category-coffee-and-herbal-tea-maker/"
+                },
+                {
+                  "title": "سماور",
+                  "link": "https://www.digikala.com/search/category-samovar/"
+                },
+                {
+                  "title": "قوری",
+                  "link": "https://www.digikala.com/search/category-kettlteapot/"
+                },
+                {
+                  "title": "کتری",
+                  "link": "https://www.digikala.com/search/category-kettlteapot/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "لوازم خانگی برقی",
+      "icon": "#Electrical",
+      "image": "./src/images/لوازم خانگی برقی.webp",
+      "columns": []
+    },
+    {
+      "id": 6,
+      "title": "آرایشی بهداشتی",
+      "icon": "#PersonalCare",
+      "image": "./src/images/آرایشی و بهداشتی.webp",
+      "columns": []
+    },
+    {
+      "id": 7,
+      "title": "مد و پوشاک",
+      "icon": "#Clothes",
+      "image": "./src/images/مد و پوشاک.webp",
+      "columns": []
+    },
+    {
+      "id": 8,
+      "title": "طلا و نقره",
+      "icon": "#GoldAndMetal",
+      "image": "./src/images/طلا و نقره.webp",
+      "columns": []
+    },
+    {
+      "id": 9,
+      "title": "خودرو و موتورسیکلت",
+      "icon": "#Cars",
+      "image": "./src/images/خودرو و موتور سیکلت.webp",
+      "columns": []
+    },
+    {
+      "id": 10,
+      "title": "سلامت و پزشکی",
+      "icon": "#Health",
+      "image": "./src/images/سلامت و پزشکی.webp",
+      "columns": []
+    },
+    {
+      "id": 11,
+      "title": "ابزارآلات و تجهیزات",
+      "icon": "#ToolsAndEquipment",
+      "image": "./src/images/ابزار آلات و تجهیزات.webp",
+      "columns": []
+    },
+    {
+      "id": 12,
+      "title": "کتاب و هنر",
+      "icon": "#Art",
+      "image": "./src/images/کتاب و هنر.webp",
+      "columns": []
+    },
+    {
+      "id": 13,
+      "title": "ورزش و سفر",
+      "icon": "#SportAndTrip",
+      "image": "./src/images/ورزش و سفر.webp",
+      "columns": []
+    },
+    {
+      "id": 14,
+      "title": "کارت هدیه و گیفت کارت",
+      "icon": "#GiftCard",
+      "image": "./src/images/کارت هدیه و گیفت کارت.webp",
+      "columns": []
+    },
+    {
+      "id": 15,
+      "title": "سوپرمارکت آنلاین",
+      "icon": "#OnlineShop",
+      "image": "./src/images/سوپرمارکت آنلاین.webp",
+      "columns": []
+    },
+    {
+      "id": 16,
+      "title": "اسباب بازی،کودک و نوزاد",
+      "icon": "#Toys",
+      "image": "./src/images/اسباب بازی.webp",
+      "columns": []
+    },
+    {
+      "id": 17,
+      "title": "محصولات بومی و محلی",
+      "icon": "#Local",
+      "image": "./src/images/محصولات بومی.webp",
+      "columns": []
+    },
+    {
+      "id": 18,
+      "title": "پت شاپ",
+      "icon": "#PetShop",
+      "image": "./src/images/پت شاپ.webp",
+      "columns": []
+    }
+  ],
+  "banner": [
+    {
+      "id": 1,
+      "image": "./src/images/banner-1.webp"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/banner-2.webp"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/banner-3.webp"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/banner-4.webp"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/banner-5.webp"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/banner-6.webp"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/banner-7.webp"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/banner-8.webp"
+    },
+    {
+      "id": 9,
+      "image": "./src/images/banner-9.webp"
+    },
+    {
+      "id": 10,
+      "image": "./src/images/banner-10.webp"
+    },
+    {
+      "id": 11,
+      "image": "./src/images/banner-11.gif"
+    }
+  ],
+
+  "services": [
+    {
+      "id": 1,
+      "title": "سوپرمارکت فوری",
+      "icon": "./src/images/super market.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "سفر تابستونی",
+      "icon": "./src/images/trip.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "تلویزیون",
+      "icon": "./src/images/TV.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "لپ تاپ و تبلت",
+      "icon": "./src/images/Laptop.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "سوپرمارکت",
+      "icon": "./src/images/supermarket.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "فضای اجتماعی",
+      "icon": "./src/images/social media.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "لپ تاپ و تبلت",
+      "icon": "./src/images/Laptop.webp",
+      "url": ""
+    },
+    {
+      "id": 1,
+      "title": "سفر تابستونی",
+      "icon": "./src/images/trip.webp",
+      "url": ""
+    }
+  ],
+  "cards": [
+    {
+      "id": 1,
+      "title": "دیجی کالا سرویس",
+      "description": "خدمات تخصصی نصب و تعمیر",
+      "icon": "./src/images/bicycle.webp",
+      "link": "https://example.com/service"
+    },
+    {
+      "id": 2,
+      "title": "دیجی کالا مهر",
+      "description": "همه چیز برای این روزا",
+      "icon": "./src/images/Gold & Metal.webp",
+      "link": "https://example.com/mehr"
+    },
+    {
+      "id": 3,
+      "title": "۱ میلیون تخفیف بیشتر",
+      "description": "",
+      "icon": "./src/images/JAM.webp",
+      "link": "https://example.com/ds"
+    },
+    {
+      "id": 4,
+      "title": "طلا زیر ۱۰۰ هزار",
+      "description": "",
+      "icon": "./src/images/plus.webp",
+      "link": "https://example.com/gold"
+    },
+    {
+      "id": 4,
+      "title": "طلا زیر ۱۰۰ هزار",
+      "description": "",
+      "icon": "./src/images/supermarket.webp",
+      "link": "https://example.com/gold"
+    },
+    {
+      "id": 4,
+      "title": "طلا زیر ۱۰۰ هزار",
+      "description": "",
+      "icon": "./src/images/supermarket.webp",
+      "link": "https://example.com/gold"
+    },
+    {
+      "id": 4,
+      "title": "طلا زیر ۱۰۰ هزار",
+      "description": "",
+      "icon": "./src/images/trip.webp",
+      "link": "https://example.com/gold"
+    }
+  ],
+  "advertisementPics": [
+    {
+      "id": 1,
+      "image": "./src/images/image1.webp",
+      "link": "https://www.digikala.com/landing/theweekendproject/?&promo_name=%D9%BE%D8%B1%D9%88%DA%98%D9%87+%D8%A2%D8%AE%D8%B1+%D9%87%D9%81%D8%AA%D9%87+%D8%A7%DB%8C+-+%D9%88%D8%A8&promo_position=home_top&promo_creative=210496&bCode=210496"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/image2.webp",
+      "link": "https://www.digikala.com/product-list/plp_424776882/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%86%D9%88%D8%AA%D8%B1%DB%8C%DA%A9%D8%A7&promo_position=home_top&promo_creative=210209&bCode=210209"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/image3.webp",
+      "link": "https://www.digikala.com/product-list/plp_424719079/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%BE%D8%A7%DA%A9%D8%B4%D9%88&promo_position=home_top&promo_creative=210213&bCode=210213"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/image4.webp",
+      "link": "https://www.digikala.com/product-list/plp_425630725/?sort=20&utm_source=onsite&utm_medium=banner&utm_campaign=lowestLT&utm_content=050422&utm_term=typea&promo_name=%D9%BE%D8%B1%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C%E2%80%8C%D8%AA%D8%B1%DB%8C%D9%86+%D9%84%D9%BE%E2%80%8C%D8%AA%D8%A7%D9%BE%E2%80%8C%D9%87%D8%A7&promo_position=home_top&promo_creative=210461&bCode=210461"
+    }
+  ],
+
+  "superMarketCategories": [
+    {
+      "id": 1,
+      "title": "آبمیوه",
+      "image": "./src/images/supermarket1.webp",
+      "discount": 35,
+      "link": "https://www.digikala.com/fresh/product/dkp-21762561/?utm_source=digikala-superweb&utm_medium=pdp"
+    },
+    {
+      "id": 2,
+      "title": "سوسیس",
+      "image": "./src/images/supermarket2.webp",
+      "discount": 35,
+      "link": "https://www.digikala.com/fresh/product/dkp-19100723/?utm_source=digikala-superweb&utm_medium=pdp"
+    },
+    {
+      "id": 3,
+      "title": "کره",
+      "image": "./src/images/supermarket3.webp",
+      "discount": 45,
+      "link": "https://www.digikala.com/fresh/product/dkp-2991633/?utm_source=digikala-superweb&utm_medium=pdp"
+    },
+    {
+      "id": 4,
+      "title": "برنج",
+      "image": "./src/images/supermarket4.webp",
+      "discount": 50,
+      "link": "https://www.digikala.com/fresh/product/dkp-19726690/?utm_source=digikala-superweb&utm_medium=pdp"
+    }
+  ],
+  "advertisementPicss": [
+    {
+      "id": 1,
+      "image": "./src/images/image5.gif",
+      "link": "https://www.digikala.com/product-list/plp_424663979/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D8%A8%D9%87%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%A7%D8%B3&promo_position=home_top_second&promo_creative=210215&bCode=210215"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/image6.gif",
+      "link": "https://www.digikala.com/landing/taj-iran/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D8%AA%D8%A7%D8%AC&promo_position=home_top_second&promo_creative=210217&bCode=210217"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/image7.webp",
+      "link": "https://www.digikala.com/product-list/plp_418155971/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%85%D9%87%D8%B1%DA%AF%DB%8C%D8%A7%D9%87&promo_position=home_top_second&promo_creative=210331&bCode=210331"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/image8.webp",
+      "link": "https://www.digikala.com/product/dkp-18342886/%DA%A9%D9%BE%D8%B3%D9%88%D9%84-%D9%86%D9%88%D8%A7%DA%A9%D8%B3%D8%A7-%D8%B9%D8%A8%DB%8C%D8%AF%DB%8C-%D8%A8%D8%B3%D8%AA%D9%87-30-%D8%B9%D8%AF%D8%AF%DB%8C/?&promo_name=%D9%BE%D8%A7%D8%B1%D8%AA%D9%86%D8%B1%D8%B4%DB%8C%D9%BE-%D9%86%D9%88%D8%A2%DA%A9%D8%B3%D8%A7&promo_position=home_top_second&promo_creative=210343&bCode=210343"
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "پرسیل",
+      "image": "./src/images/پرسیل.webp"
+    },
+    {
+      "id": 2,
+      "name": "پریل",
+      "image": "./src/images/پریل.webp"
+    },
+    {
+      "id": 3,
+      "name": "پانتر",
+      "image": "./src/images/پنتر.webp"
+    },
+    {
+      "id": 4,
+      "name": "هوآوی",
+      "image": "./src/images/huawi.webp"
+    },
+    {
+      "id": 5,
+      "name": "ADATA",
+      "image": "./src/images/adata.webp"
+    },
+    {
+      "id": 6,
+      "name": "ایکس ویژن",
+      "image": "./src/images/ایکس ویژن.webp"
+    },
+    {
+      "id": 7,
+      "name": "کاله",
+      "image": "./src/images/کاله.webp"
+    },
+    {
+      "id": 8,
+      "name": "چرم مشهد",
+      "image": "./src/images/چرم مشهد.webp"
+    },
+    {
+      "id": 9,
+      "name": "فولیکا",
+      "image": "./src/images/فولیکا.webp"
+    },
+    {
+      "id": 10,
+      "name": "شیائومی",
+      "image": "./src/images/شیائومی.webp"
+    },
+    {
+      "id": 11,
+      "name": "سامسونگ",
+      "image": "./src/images/سامسونگ.webp"
+    },
+    {
+      "id": 12,
+      "name": "ساعی",
+      "image": "./src/images/ساعی.webp"
+    },
+    {
+      "id": 13,
+      "name": "اکتیو",
+      "image": "./src/images/اکتیو.webp"
+    },
+    {
+      "id": 14,
+      "name": "مای",
+      "image": "./src/images/مای.webp"
+    },
+    {
+      "id": 15,
+      "name": "یوروویتال",
+      "image": "./src/images/یوروویتال.webp"
+    },
+    {
+      "id": 16,
+      "name": "لافارر",
+      "image": "./src/images/لافارر.webp"
+    },
+    {
+      "id": 17,
+      "name": "چینی زرین",
+      "image": "./src/images/چینی زرین.webp"
+    },
+    {
+      "id": 18,
+      "name": "آداتا",
+      "image": "./src/images/adata.webp"
+    }
+  ],
+  "vitamins": [
+    {
+      "id": 1,
+      "title": "قرص ویتامین D3-1000 واحدی  بسته 60 عددی",
+      "price": 389000,
+      "oldPrice": 450000,
+      "discount": 14,
+      "image": "./src/images/vitaD3.webp"
+    },
+    {
+      "id": 2,
+      "title": "قرص اکوفاین یوروویتال بسته 60 عددی",
+      "price": 279000,
+      "oldPrice": 320000,
+      "discount": 13,
+      "image": "./src/images/Ecofine.webp"
+    },
+    {
+      "id": 3,
+      "title": "قرص زینک پلاس پابا یوروویتال بسته 60 عددی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/zinkplus.webp"
+    },
+    {
+      "id": 4,
+      "title": "کپسول ژلاتینی نرم زینک پلاس فلکسان بسته 60 ععدی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/Zinc.webp"
+    },
+    {
+      "id": 5,
+      "title": "قرص مولتی پلاس فور من اسپرت یوروویتال بسته 60 عددی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/Muliplus.webp"
+    },
+    {
+      "id": 6,
+      "title": "قرص منیزیم بیس گلایسینات مگامگ 400 سمر طب درمان بسته 60 عددی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/MeagaMag.webp"
+    },
+    {
+      "id": 7,
+      "title": "قرص ویتامین ب کمپلکس یوروویتال بسته 60 عددی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/B-complex.webp"
+    },
+    {
+      "id": 8,
+      "title": "کپسول روغن ماهی 1000 امگا 3 کارن بسته 50 عددی",
+      "price": 169000,
+      "oldPrice": 200000,
+      "discount": 15,
+      "image": "./src/images/Omega-3.webp"
+    }
+  ],
+  "headphones": [
+    {
+      "id": 1,
+      "title": "هدفون بی سیم سامسونگ مدل Galaxy Buds FE",
+      "price": 3290000,
+      "oldPrice": 3890000,
+      "discount": 15,
+      "image": "./src/images/headphone-1.webp"
+    },
+    {
+      "id": 2,
+      "title": "هدفون بی سیم اپل مدل AirPods Pro 2",
+      "price": 12990000,
+      "oldPrice": 13990000,
+      "discount": 7,
+      "image": "./src/images/headphone-2.webp"
+    },
+    {
+      "id": 3,
+      "title": "هندزفری بی سیم شیائومی Redmi Buds 5",
+      "price": 1890000,
+      "oldPrice": 2190000,
+      "discount": 14,
+      "image": "./src/images/headphone-3.webp"
+    },
+    {
+      "id": 4,
+      "title": "هدست گیمینگ ریزر مدل Kraken X",
+      "price": 3990000,
+      "oldPrice": 4590000,
+      "discount": 13,
+      "image": "./src/images/headphone-4.webp"
+    },
+    {
+      "id": 5,
+      "title": "هدفون بی سیم جی بی ال مدل Tune 720BT",
+      "price": 4490000,
+      "oldPrice": 4990000,
+      "discount": 10,
+      "image": "./src/images/headphone-5.webp"
+    },
+    {
+      "id": 6,
+      "title": "هدفون سونی مدل WH-CH520",
+      "price": 3790000,
+      "oldPrice": 4290000,
+      "discount": 12,
+      "image": "./src/images/headphone-6.webp"
+    },
+    {
+      "id": 7,
+      "title": "هندزفری سیمی سامسونگ مدل EO-IA500",
+      "price": 490000,
+      "oldPrice": 590000,
+      "discount": 17,
+      "image": "./src/images/headphone-7.webp"
+    },
+    {
+      "id": 8,
+      "title": "هدفون بی سیم انکر Soundcore R50i",
+      "price": 1490000,
+      "oldPrice": 1790000,
+      "discount": 17,
+      "image": "./src/images/headphone-8.webp"
+    },
+    {
+      "id": 9,
+      "title": "هدست گیمینگ لاجیتک مدل G435",
+      "price": 4990000,
+      "oldPrice": 5690000,
+      "discount": 12,
+      "image": "./src/images/headphone-9.webp"
+    }
+  ],
+  "carAccessories": [
+    {
+      "id": 1,
+      "title": "جارو شارژی خودرو مدل YT-M2037",
+      "price": 690000,
+      "oldPrice": 850000,
+      "discount": 19,
+      "image": "./src/images/cartools-1.webp"
+    },
+    {
+      "id": 2,
+      "title": "الوایر خودرو مدل Abi.BstYdk طول ۲ متر",
+      "price": 490000,
+      "oldPrice": 620000,
+      "discount": 21,
+      "image": "./src/images/cartools-2.webp"
+    },
+    {
+      "id": 3,
+      "title": "کیت نورپردازی داخل خودرو دریم لایت مدل musical",
+      "price": 1890000,
+      "oldPrice": 2290000,
+      "discount": 17,
+      "image": "./src/images/cartools-3.webp"
+    },
+    {
+      "id": 4,
+      "title": "تستر فیوز خودرو مدل 65384 بسته 13 عددی",
+      "price": 1390000,
+      "oldPrice": 1590000,
+      "discount": 13,
+      "image": "./src/images/cartools-4.webp"
+    },
+    {
+      "id": 5,
+      "title": " عیب یاب دیاگ بلوتوثی خودرو مدل ELM327 mini V2.1 ",
+      "price": 2490000,
+      "oldPrice": 2890000,
+      "discount": 14,
+      "image": "./src/images/cartools-5.webp"
+    },
+    {
+      "id": 6,
+      "title": "یخچال فریزر خودرو ایستکول مدل 4040",
+      "price": 590000,
+      "oldPrice": 690000,
+      "discount": 14,
+      "image": "./src/images/cartools-6.webp"
+    },
+    {
+      "id": 7,
+      "title": "روکش پدال پراید مدل Prd-03 بسته 3 عددی",
+      "price": 165000,
+      "oldPrice": 210000,
+      "discount": 21,
+      "image": "./src/images/cartools-7.webp"
+    },
+    {
+      "id": 8,
+      "title": "نوار نسوز اگزوز مدل FG5",
+      "price": 350000,
+      "oldPrice": 430000,
+      "discount": 19,
+      "image": "./src/images/cartools-8.webp"
+    },
+    {
+      "id": 9,
+      "title": "آینه نقطه کور خودرو مدل SLV بسته 2 عددی",
+      "price": 1250000,
+      "oldPrice": 1490000,
+      "discount": 16,
+      "image": "./src/images/cartools-9.webp"
+    }
+  ],
+  "campingAccessories": [
+    {
+      "id": 1,
+      "title": "خودشور سفری لایف کمپ مدل 45891",
+      "price": 3290000,
+      "oldPrice": 3890000,
+      "discount": 15,
+      "image": "./src/images/camp-1.webp"
+    },
+    {
+      "id": 2,
+      "title": "جت فن مدل چندکاره کد F028 ",
+      "price": 2450000,
+      "oldPrice": 2790000,
+      "discount": 12,
+      "image": "./src/images/camp-2.webp"
+    },
+    {
+      "id": 3,
+      "title": "جا ادویه ای سفری بالیت مدل M002",
+      "price": 690000,
+      "oldPrice": 850000,
+      "discount": 19,
+      "image": "./src/images/camp-3.webp"
+    },
+    {
+      "id": 4,
+      "title": "بیده شارژی گرین لاین مدل GNCMTBDTSPYBK",
+      "price": 990000,
+      "oldPrice": 1190000,
+      "discount": 17,
+      "image": "./src/images/camp-4.webp"
+    },
+    {
+      "id": 5,
+      "title": "یخدان سفری دیمو مدل Y34chrik گنجایش 6 لیتر",
+      "price": 1890000,
+      "oldPrice": 2190000,
+      "discount": 14,
+      "image": "./src/images/camp-5.webp"
+    },
+    {
+      "id": 6,
+      "title": "کارابین کد cm5479 بسته 2 عددی",
+      "price": 590000,
+      "oldPrice": 690000,
+      "discount": 14,
+      "image": "./src/images/camp-6.webp"
+    },
+    {
+      "id": 7,
+      "title": "نظم دهنده سفری صفاهان کمپ مدل جا ادویه کد SC-L7000 بسته 7 عددی",
+      "price": 1450000,
+      "oldPrice": 1690000,
+      "discount": 14,
+      "image": "./src/images/camp-7.webp"
+    },
+    {
+      "id": 8,
+      "title": "بالش بادی سفری اینتکس مدل LBT01",
+      "price": 2390000,
+      "oldPrice": 2790000,
+      "discount": 15,
+      "image": "./src/images/camp-8.webp"
+    },
+    {
+      "id": 9,
+      "title": "تشک بادی مدل ماشین کد 111",
+      "price": 320000,
+      "oldPrice": 390000,
+      "discount": 18,
+      "image": "./src/images/camp-9.webp"
+    }
+  ],
+  "fans": [
+    {
+      "id": 1,
+      "title": "پنکه شارژی مدل شارژی لیتیومی LEF F1 باتری ۴۸ ولتی 15000 میلی آمپر",
+      "price": 890000,
+      "oldPrice": 1090000,
+      "discount": 18,
+      "image": "./src/images/fan-1.webp"
+    },
+    {
+      "id": 2,
+      "title": "پنکه رومیزی مدل مه پاش",
+      "price": 490000,
+      "oldPrice": 590000,
+      "discount": 17,
+      "image": "./src/images/fan-2.webp"
+    },
+    {
+      "id": 3,
+      "title": "پنکه رومیزی مدل HANDHELD MINI ظرفیت 250 میلی آمپر ساعت",
+      "price": 790000,
+      "oldPrice": 920000,
+      "discount": 14,
+      "image": "./src/images/fan-3.webp"
+    },
+    {
+      "id": 4,
+      "title": "پنکه شارژی مدل سرمایش دار کد K-801 ظرفیت 4000 میلی آمپر ساعت",
+      "price": 620000,
+      "oldPrice": 750000,
+      "discount": 17,
+      "image": "./src/images/fan-4.webp"
+    },
+    {
+      "id": 5,
+      "title": "پنکه رومیزی کالامان مدل K4D ظرفیت ۴۰۰۰ میلی‌آمپر ساعت",
+      "price": 690000,
+      "oldPrice": 840000,
+      "discount": 18,
+      "image": "./src/images/fan-5.webp"
+    },
+    {
+      "id": 6,
+      "title": "پنکه رومیزی مدل AIR COOLER FAN",
+      "price": 450000,
+      "oldPrice": 540000,
+      "discount": 17,
+      "image": "./src/images/fan-6.webp"
+    },
+    {
+      "id": 7,
+      "title": "پنکه شارژی تی پی تی مدل T01 ظرفیت 1200 میلی آمپر",
+      "price": 990000,
+      "oldPrice": 1190000,
+      "discount": 17,
+      "image": "./src/images/fan-7.webp"
+    },
+    {
+      "id": 8,
+      "title": "پنکه شارژی کی پی جی مدل NF12W-B22",
+      "price": 350000,
+      "oldPrice": 420000,
+      "discount": 17,
+      "image": "./src/images/fan-8.webp"
+    }
+  ],
+  "moisturizers": [
+    {
+      "id": 1,
+      "title": "کرم آبرسان راکوتن مدل Prebiotic حجم 50 میلی‌لیتر",
+      "price": 459000,
+      "oldPrice": 550000,
+      "discount": 17,
+      "image": "./src/images/camp-1.webp"
+    },
+    {
+      "id": 2,
+      "title": "کرم مرطوب کننده لافارر مناسب پوست چرب",
+      "price": 329000,
+      "oldPrice": 390000,
+      "discount": 16,
+      "image": "./src/images/crem-2.webp"
+    },
+    {
+      "id": 3,
+      "title": "کرم مرطوب کننده کامان مدل Oil Plus",
+      "price": 159000,
+      "oldPrice": 190000,
+      "discount": 16,
+      "image": "./src/images/crem-3.webp"
+    },
+    {
+      "id": 4,
+      "title": "کرم آبرسان سیمپل مدل Rich Moisturiser",
+      "price": 389000,
+      "oldPrice": 450000,
+      "discount": 14,
+      "image": "./src/images/crem-4.webp"
+    },
+    {
+      "id": 5,
+      "title": "کرم مرطوب کننده نیوآ مدل Soft",
+      "price": 219000,
+      "oldPrice": 260000,
+      "discount": 16,
+      "image": "./src/images/crem-5.webp"
+    },
+    {
+      "id": 6,
+      "title": "کرم آبرسان آردن هیدرا پلاس",
+      "price": 249000,
+      "oldPrice": 300000,
+      "discount": 17,
+      "image": "./src/images/crem-6.webp"
+    },
+    {
+      "id": 7,
+      "title": "کرم مرطوب کننده سراوی مدل Moisturizing Cream",
+      "price": 1090000,
+      "oldPrice": 1250000,
+      "discount": 13,
+      "image": "./src/images/crem-7.webp"
+    },
+    {
+      "id": 8,
+      "title": "کرم آبرسان وچه مناسب پوست خشک",
+      "price": 279000,
+      "oldPrice": 330000,
+      "discount": 15,
+      "image": "./src/images/crem-8.webp"
+    },
+    {
+      "id": 9,
+      "title": "کرم مرطوب کننده مای مدل Aloe Vera",
+      "price": 99000,
+      "oldPrice": 120000,
+      "discount": 18,
+      "image": "./src/images/crem-9.webp"
+    }
+  ],
+  "bestSelling": [
+    {
+      "id": 1,
+      "title": "کاور آکام مدل AMC-WA14-BMW-28 مناسب برای گوشی موبایل اپل iPhone 14",
+      "image": "./src/images/image13.webp"
+    },
+    {
+      "id": 2,
+      "title": "کاور آکام مدل AMC-WA14-BMW-28 مناسب برای گوشی موبایل اپل iPhone 14",
+      "image": "./src/images/image14.webp"
+    },
+    {
+      "id": 3,
+      "title": "پوستر طرح کهکشان و ستارگان مدل قایق تنها کد AR5900",
+      "image": "./src/images/image15.webp"
+    },
+    {
+      "id": 4,
+      "title": "کاور آکام مدل AMC-WSGA35-PEARL3 مناسب برای گوشی موبایل سامسونگ Galaxy A35",
+      "image": "./src/images/image16.webp"
+    },
+    {
+      "id": 5,
+      "title": "کاور آکام مدل AMC-WA15PLUS-SPIDER MAN16 مناسب برای گوشی موبایل اپل iPhone 15 Plus",
+      "image": "./src/images/image17.webp"
+    },
+    {
+      "id": 6,
+      "title": "پوستر مدل بک لایت طرح لاک ناخن مدل رنگارنگ کد ARY92",
+      "image": "./src/images/image18.webp"
+    },
+    {
+      "id": 7,
+      "title": "کاور آکام مدل AMC-WA11PROMAX-BENZ-41 مناسب برای گوشی موبایل اپل iPhone 11 Pro Max",
+      "image": "./src/images/image19.webp"
+    },
+    {
+      "id": 8,
+      "title": "کاور آکام مدل AMC-WA13PROMAX-JWELERY-3 مناسب برای گوشی موبایل اپل iPhone 13 Pro Max",
+      "image": "./src/images/image20.webp"
+    },
+    {
+      "id": 9,
+      "title": "کاور آکام مدل AMC-WSGZFOLD5-DOGS-5 مناسب برای گوشی موبایل سامسونگ Galaxy Z Fold 5",
+      "image": "./src/images/image21.webp"
+    },
+    {
+      "id": 10,
+      "title": "کاور آکام مدل AMC-WA11-TINTIN-7 مناسب برای گوشی موبایل اپل iPhone 11",
+      "image": "./src/images/image22.webp"
+    },
+    {
+      "id": 11,
+      "title": "کاور آکام مدل AMC-WA14PROMAX-TINTIN-2 مناسب برای گوشی موبایل اپل iPhone 14 Pro Max",
+      "image": "./src/images/image23.webp"
+    },
+    {
+      "id": 12,
+      "title": "کاور آکام مدل AMC-WAXSM-CARTOONS-6 مناسب برای گوشی موبایل اپل iPhone Xs Max",
+      "image": "./src/images/image24.webp"
+    },
+    {
+      "id": 13,
+      "title": "کوسن پاد آفرین مدل پنگوئن های کیوت کد 416 سایز 30*30 سانتی متر",
+      "image": "./src/images/image25.webp"
+    },
+    {
+      "id": 14,
+      "title": "کاور آکام مدل AMC-WTA15PRO-ANGRY BIRDS2 مناسب برای گوشی موبایل اپل iPhone 15 Pro",
+      "image": "./src/images/image26.webp"
+    },
+    {
+      "id": 15,
+      "title": "پرده طرح بتمن مدل مخمل پانچی کد 5271L z سایز 140x200 سانتی متر",
+      "image": "./src/images/image27.webp"
+    }
+  ],
+  "hotProducts": [
+    {
+      "id": 1,
+      "title": "پخش کننده خانگی جی بی ال مدل PARTY BOX 710",
+      "image": "./src/images/image28.webp"
+    },
+    {
+      "id": 2,
+      "title": "کارواش فورد مدل FPWE F2.1",
+      "image": "./src/images/image29.webp"
+    },
+    {
+      "id": 3,
+      "title": "لیپ گلاس مای مدل لومینوس شماره 12",
+      "image": "./src/images/image30.webp"
+    },
+    {
+      "id": 4,
+      "title": "هدفون بلوتوثی کیو سی وای مدل T13X با نویز کنسلینگ میکروفون (ENC)، درگاه شارژ USB Type-C، دارای میکروفون چهارگانه، امکان حذف صدای مزاحم محیط، مقاوم در برابر رطوبت و عرق",
+      "image": "./src/images/image31.webp"
+    },
+    {
+      "id": 5,
+      "title": "قرص کلاژن یوروویتال 1000 میلی‌گرم بسته 30 عددی تقویت سلامت پوست و مو با ویتامین C و آهن، افزایش استحکام و کاهش چین و چروک پوست، آنتی‌اکسیدان قوی و بهبود درخشندگی پوست، ساخت آلمان",
+      "image": "./src/images/image32.webp"
+    },
+    {
+      "id": 6,
+      "title": "ماشین ظرفشویی 12 نفره دوو مدل DD-F1291",
+      "image": "./src/images/image33.webp"
+    },
+    {
+      "id": 7,
+      "title": "استیک ضد تعریق زنانه آمبرلا مدل اسپا حجم 90 میلی لیتر",
+      "image": "./src/images/image34.webp"
+    },
+    {
+      "id": 8,
+      "title": "کرم روشن کننده گاتیو مدل ویتامین سی حجم 40 میلی لیتر",
+      "image": "./src/images/image35.webp"
+    },
+    {
+      "id": 9,
+      "title": "شارژر دیواری 30 وات انکر مدل Zolo A2698 EU",
+      "image": "./src/images/image36.webp"
+    },
+    {
+      "id": 10,
+      "title": "ساعت هوشمند 47 میلی‌متری ناتینگ مدل CMF Watch Pro 3 با بند سیلیکونی",
+      "image": "./src/images/image37.webp"
+    },
+    {
+      "id": 11,
+      "title": "شمش طلا 18 عیار ونوس گلد مدل گل رز",
+      "image": "./src/images/image38.webp"
+    },
+    {
+      "id": 12,
+      "title": "پودر پروتئین با طعم بیسکوئیت کاله پرو - 1800 گرم",
+      "image": "./src/images/image39.webp"
+    },
+    {
+      "id": 13,
+      "title": "تلویزیون 32 اینچ ال ای دی سام مدل UA32F6000MHCHD",
+      "image": "./src/images/image40.webp"
+    },
+    {
+      "id": 14,
+      "title": "ارگانایزر آشپزخانه مدل 072 بسته 2 عددی",
+      "image": "./src/images/image41.webp"
+    },
+    {
+      "id": 15,
+      "title": "گوشی موبایل سامسونگ مدل Galaxy S26 Ultra دو سیم‌کارت ظرفیت 256 گیگابایت و رم 12 گیگابایت - ویتنام",
+      "image": "./src/images/image42.webp"
+    }
+  ],
+  "footerBrands": [
+    {
+      "id": 1,
+      "image": "./src/images/image52.svg"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/image53.svg"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/image54.svg"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/image55.svg"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/image56.svg"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/image57.svg"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/image58.svg"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/image59.svg"
+    },
+    {
+      "id": 9,
+      "image": "./src/images/image60.svg"
+    },
+    {
+      "id": 10,
+      "image": "./src/images/image61.svg"
+    },
+    {
+      "id": 11,
+      "image": "./src/images/image62.svg"
+    },
+    {
+      "id": 12,
+      "image": "./src/images/image63.svg"
+    },
+    {
+      "id": 13,
+      "image": "./src/images/image64.svg"
+    },
+    {
+      "id": 14,
+      "image": "./src/images/image65.svg"
+    },
+    {
+      "id": 15,
+      "image": "./src/images/image66.svg"
+    },
+    {
+      "id": 16,
+      "image": "./src/images/image67.svg"
+    },
+    {
+      "id": 17,
+      "image": "./src/images/image68.svg"
+    },
+    {
+      "id": 18,
+      "image": "./src/images/image69.svg"
+    }
+  ]
+}

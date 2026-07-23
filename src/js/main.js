@@ -1,0 +1,12 @@
+import "./menu.js";
+import banner from "./slider.js";
+banner();
+import "./services.js";
+import "./modal.js";
+import "./time.js";
+import "./amazing.js";
+import "./categories.js";
+import "./brands.js";
+import "./bestselling.js";
+import "./button.js";
+import "./header.js";
